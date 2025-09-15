@@ -5,8 +5,7 @@ public class Pruebas {
     public static void main(String[] args) {
         /*No se puede acceder al atributo "tipo", 
          * ya que tiene tipo de acceso default.
-         * Solo se podria acceder desde otro paquete
-         * a traves de una subclase.
+         * Solo se podra acceder a el dentro del mismo paquete
          */
         
         Vehiculo v = new Vehiculo("Terrestre");
